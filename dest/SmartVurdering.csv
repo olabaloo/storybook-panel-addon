@@ -1,0 +1,3 @@
+module,moduleVersion,namedImport,repoPath,tsProject,filePath
+"@gyldendal/kobber-components/react","^0.3.14","KobberProgressBar","C:\Users\gnfoli\AppData\Local\Temp\temporary-repos\smartVurdering","smartvurdering","src\pages\student\assignment\components\sceneSlideControls\index.tsx"
+"@gyldendal/kobber-components/react","^0.3.14","KobberProgressBarItem","C:\Users\gnfoli\AppData\Local\Temp\temporary-repos\smartVurdering","smartvurdering","src\pages\student\assignment\components\sceneSlideControls\index.tsx"

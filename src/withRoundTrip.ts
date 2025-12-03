@@ -37,3 +37,16 @@ export const withRoundTrip: DecoratorFunction = (storyFn, context) => {
 
   return storyFn();
 };
+
+export const withData: DecoratorFunction = (storyFn) => {
+  const emit = useChannel({
+    [EVENTS.REQUEST]: () => {
+      emit(EVENTS.RESULT, console.info("Her (useChannel))"));
+    },
+  });
+  useEffect(() => {
+    emit(EVENTS.RESULT, console.info("Her (useeffect))"));
+  });
+  console.info('Fetching data from canvas...');
+  return storyFn();
+}

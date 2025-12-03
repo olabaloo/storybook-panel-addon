@@ -1,0 +1,2 @@
+module,moduleVersion,namedImport,repoPath,tsProject,filePath
+"@gyldendal/kobber-components/init","^0.7.2","init","C:\Users\gnfoli\AppData\Local\Temp\temporary-repos\contentTemplates","dynamic-templates","src\base\utility\kobber-registry.ts"
