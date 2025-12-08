@@ -3,7 +3,7 @@ import type { Result } from 'src/types';
 import { AddonPanel } from 'storybook/internal/components';
 import { Button, Placeholder, TabsState } from 'storybook/internal/components';
 import { useChannel } from 'storybook/manager-api';
-import { styled, useTheme } from 'storybook/theming';
+import { useTheme } from 'storybook/theming';
 
 import { EVENTS } from '../constants';
 import { List } from './List';
@@ -11,10 +11,6 @@ import { List } from './List';
 interface PanelProps {
   active?: boolean;
 }
-
-export const RequestDataButton = styled(Button)({
-  marginTop: '1rem',
-});
 
 export const Panel: React.FC<PanelProps> = memo(function MyPanel(props: PanelProps) {
   const theme = useTheme();
@@ -46,7 +42,7 @@ export const Panel: React.FC<PanelProps> = memo(function MyPanel(props: PanelPro
               button below to fetch data for the other two tabs.
             </Fragment>
             <Fragment>
-              <RequestDataButton onClick={fetchData}>Request data</RequestDataButton>
+              <Button onClick={fetchData}>Request data</Button>
             </Fragment>
           </Placeholder>
         </div>

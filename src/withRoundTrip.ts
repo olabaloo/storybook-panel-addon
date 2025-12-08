@@ -1,7 +1,8 @@
-import { Result } from 'src/types';
+import type { Result } from 'src/types';
 import { useEffect, useChannel } from 'storybook/preview-api';
 import type { DecoratorFunction } from 'storybook/internal/types';
 
+import { references } from "@gyldendal/kobber-components/.references.mts";
 import { EVENTS } from './constants';
 
 /**
@@ -24,14 +25,29 @@ const check = (canvas: ParentNode = globalThis.document): Result => {
   };
 };
 
+const fetchCsv = () => {
+  const pathToFile = "../dest/all.csv";
+  fetch(pathToFile).then(response => {
+    return response.text();
+  }).then(data => {
+    console.info(data);
+  });
+}
+
+const fetchReferences = () => {
+  console.info(references);
+}
+
 export const withRoundTrip: DecoratorFunction = (storyFn, context) => {
   const canvasElement = context.canvasElement as ParentNode;
   const emit = useChannel({
     [EVENTS.REQUEST]: () => {
+      console.info("withRoundTrip (useChannel))")
       emit(EVENTS.RESULT, check(canvasElement));
     },
   });
   useEffect(() => {
+    console.info("withRoundTrip (useeffect))");
     emit(EVENTS.RESULT, check(canvasElement));
   });
 
@@ -41,11 +57,11 @@ export const withRoundTrip: DecoratorFunction = (storyFn, context) => {
 export const withData: DecoratorFunction = (storyFn) => {
   const emit = useChannel({
     [EVENTS.REQUEST]: () => {
-      emit(EVENTS.RESULT, console.info("Her (useChannel))"));
+      emit(EVENTS.RESULT, console.info("withData (useChannel, called by useeffect)"));
     },
   });
   useEffect(() => {
-    emit(EVENTS.RESULT, console.info("Her (useeffect))"));
+    emit(EVENTS.RESULT, fetchReferences());
   });
   console.info('Fetching data from canvas...');
   return storyFn();
