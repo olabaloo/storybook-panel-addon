@@ -1,7 +1,7 @@
-[10:09:07.937] [INFO] storybook v10.2.0-alpha.3
-[10:09:08.845] [DEBUG] Getting package.json info for C:/Development/storybook-panel-addon/package.json...
-[10:09:09.499] [INFO] Starting...
-[10:09:09.759] [ERROR] [38;2;241;97;97mError: Build failed with 1 error:
+[12:54:06.681] [INFO] storybook v10.2.0-alpha.3
+[12:54:07.515] [DEBUG] Getting package.json info for C:/Development/storybook-panel-addon/package.json...
+[12:54:08.205] [INFO] Starting...
+[12:54:08.429] [ERROR] [38;2;241;97;97mError: Build failed with 1 error:
 node_modules/.cache/storybook/1c3385a5d25e538d10b518b310c74d3ca2690b6aaffeadccd74da79736171f86/sb-manager/2/manager-bundle.js:1:7: ERROR: Could not resolve "C:/Development/storybook-panel-addon/dist/manager.js"[39m
     at failureErrorWithLog (.\node_modules\esbuild\lib\main.js:1467:15)
     at .\node_modules\esbuild\lib\main.js:926:25
@@ -13,5 +13,5 @@ node_modules/.cache/storybook/1c3385a5d25e538d10b518b310c74d3ca2690b6aaffeadccd7
     at Socket.readFromStdout (.\node_modules\esbuild\lib\main.js:581:7)
     at Socket.emit (node:events:519:28)
     at addChunk (node:internal/streams/readable:561:12)
-[10:09:09.764] [WARN] Broken build, fix the error above.
+[12:54:08.435] [WARN] Broken build, fix the error above.
 You may need to refresh the browser.

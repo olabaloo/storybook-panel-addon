@@ -2,7 +2,7 @@ import type { Result } from 'src/types';
 import { useEffect, useChannel } from 'storybook/preview-api';
 import type { DecoratorFunction } from 'storybook/internal/types';
 
-import { references } from "@gyldendal/kobber-components/.references.mts";
+import { references } from "../dest/.references.mts";
 import { EVENTS } from './constants';
 
 /**
