@@ -78,10 +78,12 @@
   },
   "dependencies": {
     "lit": "^3.2.1",
+    "@lit-labs/observers": "^2.0.6",
     "@lit/react": "^1.0.7",
     "lit-html": "^3.2.1",
     "@lit/context": "^1.1.5",
-    "@gyldendal/kobber-components": "^0.7.2"
+    "@gyldendal/kobber-components": "^0.7.2",
+    "stylis": "^4.3.6"
   },
   "peerDependencies": {
     "storybook": "*"
